@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero Local Save"
+  short_description: "Save downloaded papers into local Zotero"
+  default_prompt: "Use $zotero-local-save to download this paper and save it into my local Zotero library with the PDF attached."

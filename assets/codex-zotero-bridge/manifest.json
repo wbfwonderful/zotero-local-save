@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Codex Zotero Bridge",
+  "version": "0.2.1",
+  "description": "Local endpoint for importing Codex-downloaded PDFs into Zotero.",
+  "applications": {
+    "zotero": {
+      "id": "codex-zotero-bridge@example.com",
+      "strict_min_version": "9.0.4",
+      "strict_max_version": "9.0.*",
+      "update_url": "https://example.com/codex-zotero-bridge/updates.json"
+    }
+  }
+}
